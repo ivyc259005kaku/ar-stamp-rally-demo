@@ -13,6 +13,8 @@ h1{font-size:clamp(22px,3.4vw,32px);margin:0 0 16px}
 .how ol{margin:0;padding-left:1.4em;line-height:1.8;font-weight:700}
 .how small{display:block;font-weight:500;opacity:.85;margin-top:6px;line-height:1.6}
 .qr{text-align:center;flex:none;font-size:13px;font-weight:700}
+.qrs{display:flex;gap:16px;flex:none}
+.qr.try{color:#1E6B43}
 .qr img{width:150px;height:150px;display:block;margin:0 auto 4px}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 20px}
 .links a{background:#fff;color:var(--ink);text-decoration:none;font-weight:800;border:3px solid var(--vio);border-radius:999px;padding:8px 18px}
@@ -25,12 +27,12 @@ h1{font-size:clamp(22px,3.4vw,32px);margin:0 0 16px}
 <h1>ARマーカー一覧（本番で読みとる目印）</h1>
 <div class="how">
 <div><ol>
-<li>スマホかiPadで、右のQRコードを読んで、本番のページを開きます（横向きで使います）。</li>
+<li>スマホかiPadで、右の「本番」のQRコードを読んで、ページを開きます（横向きで使います）。</li>
 <li>「カメラの使用」を許可します。</li>
 <li>この画面に出ているマーカーに、カメラを向けます。ゲームが始まります。</li>
 </ol>
-<small>パソコンの画面に出したマーカーでも試せます。マーカーを押すと、大きく表示されます。読みとりにくいときは、画面を明るくして、マーカー全体が映るように少し離してください。</small></div>
-<div class="qr"><img src="markers/qr_start.png" alt="本番のページを開くQRコード">本番のページ</div>
+<small>マーカーを使わずにスマホで遊びたいときは、緑の「カメラなしで試す」のQRコードを読んでください。パソコンの画面に出したマーカーでも試せます。マーカーを押すと、大きく表示されます。読みとりにくいときは、画面を明るくして、マーカー全体が映るように少し離してください。</small></div>
+<div class="qrs"><div class="qr"><img src="markers/qr_start.png" alt="本番のページを開くQRコード">本番（カメラで遊ぶ）</div><div class="qr try"><img src="markers/qr_try.png" alt="カメラなしで試すページを開くQRコード">カメラなしで試す</div></div>
 </div>
 <div class="links">
 <a href="./?debug">カメラなしで試す</a>

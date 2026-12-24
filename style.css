@@ -21,6 +21,7 @@ html,body{height:100%;overflow:hidden;background:#BFE3F7;font-family:"Hiragino M
 .lookbadge{position:absolute;left:50%;bottom:calc(4*var(--u));transform:translateX(-50%);background:rgba(255,255,255,.95);border:calc(.5*var(--u)) solid var(--vio);border-radius:999px;padding:calc(1.4*var(--u)) calc(4*var(--u));font-weight:900;font-size:clamp(16px,calc(3.4*var(--u)),30px);box-shadow:0 calc(.8*var(--u)) 0 rgba(60,50,140,.25);white-space:nowrap}
 #dbg{position:absolute;left:0;right:0;top:calc(12*var(--u));display:flex;gap:calc(1*var(--u));justify-content:center;align-items:flex-start;flex-wrap:wrap;padding:0 calc(2*var(--u));pointer-events:auto}
 #dbg button{pointer-events:auto}
+#dbg{bottom:0;overflow-y:auto;-webkit-overflow-scrolling:touch;padding-bottom:calc(3*var(--u));align-content:flex-start}
 #dbg .btn.done{background:#DDF5E6;border-color:#2B9A5F;color:#1E6B43}
 #dbg .btn.done::before{content:'✓ '}
 #dbgHelp a{color:#5B4FC4;font-weight:800}
@@ -245,7 +246,7 @@ html,body{height:100%;overflow:hidden;background:#BFE3F7;font-family:"Hiragino M
  #book{overflow-y:auto}
  #book h2{font-size:20px}
  .ghint{font-size:11px;line-height:1.35}
- #dbg{gap:5px}
+ #dbg{gap:5px;top:46px}
  #dbgHelp{margin-top:8px}
  #dbgHelp .card{padding:8px 14px;gap:12px;border-width:3px;border-radius:14px}
  #dbgHelp img{width:52px}
