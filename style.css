@@ -17,8 +17,14 @@ html,body{height:100%;overflow:hidden;background:#BFE3F7;font-family:"Hiragino M
 #cam .topbar{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:2vh 2.5vh;padding-top:max(2vh,env(safe-area-inset-top));pointer-events:none}
 #cam .btn{pointer-events:auto}
 .lookbadge{position:absolute;left:50%;bottom:4vh;transform:translateX(-50%);background:rgba(255,255,255,.95);border:.5vh solid var(--vio);border-radius:999px;padding:1.4vh 4vh;font-weight:900;font-size:clamp(16px,3.4vh,30px);box-shadow:0 .8vh 0 rgba(60,50,140,.25);white-space:nowrap}
-#dbg{position:absolute;left:0;right:0;top:12vh;display:flex;gap:1vh;justify-content:center;flex-wrap:wrap;pointer-events:auto}
+#dbg{position:absolute;left:0;right:0;top:12vh;display:flex;gap:1vh;justify-content:center;align-items:flex-start;flex-wrap:wrap;padding:0 2vh;pointer-events:auto}
 #dbg button{pointer-events:auto}
+#dbgHelp{flex-basis:100%;display:flex;justify-content:center;margin-top:5vh}
+#dbgHelp .card{display:flex;align-items:center;gap:3vh;max-width:min(92vw,110vh);background:rgba(255,255,255,.95);border:.5vh solid var(--vio);border-radius:3vh;padding:3vh 4vh;color:var(--ink);box-shadow:0 .8vh 0 rgba(60,50,140,.2)}
+#dbgHelp img{width:clamp(70px,18vh,150px);flex:none}
+#dbgHelp b{display:block;font-size:clamp(17px,3.4vh,30px);margin-bottom:1.2vh}
+#dbgHelp p{margin:0 0 1vh;font-weight:700;font-size:clamp(14px,2.6vh,22px);line-height:1.5}
+#dbgHelp p.s{font-weight:500;font-size:clamp(12px,2.1vh,18px);opacity:.85;margin:0}
 #finBtnWrap{position:absolute;left:0;right:0;bottom:14vh;display:flex;justify-content:center;pointer-events:none}
 #finBtnWrap .btn{pointer-events:auto;animation:bounce 1s ease-in-out infinite}
 @keyframes bounce{50%{transform:translateY(-1.2vh)}}

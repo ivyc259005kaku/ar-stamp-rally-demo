@@ -31,8 +31,9 @@ function updateCam(){
 function startCamera(){
  show('cam');updateCam();
  if(DEBUG){$('#look').style.display='none';var d=$('#dbg');d.innerHTML='';
-  for(var i=0;i<10;i++){(function(i){var b=document.createElement('button');b.className='btn small';b.textContent=i<9?String(i+1):'さいご';b.onclick=function(){openGame(i)};d.appendChild(b)})(i)}
+  for(var i=0;i<10;i++){(function(i){var b=document.createElement('button');b.className='btn small';b.textContent=i<9?(i+1)+' '+SPOTS[i].name:'さいご';b.onclick=function(){openGame(i)};d.appendChild(b)})(i)}
   var eb=document.createElement('button');eb.className='btn small';eb.textContent='エンディング';eb.onclick=playEnding;d.appendChild(eb);
+  var h=document.createElement('div');h.id='dbgHelp';h.innerHTML='<div class="card"><img src="img/guide.svg" alt=""><div><b>お試しモード（カメラなし）</b><p>上のボタンを押すと、そのスポットのゲームを試せます。</p><p class="s">本番では、iPadのカメラで各スポットの目印（マーカー）を読みとると、ゲームが始まります。「さいご」は9つ集めたあとのゲームです。</p></div></div>';d.appendChild(h);
   if(/[?&]end/.test(location.search)){playEnding();return}
   var m=location.search.match(/spot=(\d+)/);if(m)openGame(parseInt(m[1],10)-1);return}
  if(arStarted)return;arStarted=true;loadAR()}
