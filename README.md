@@ -9,6 +9,7 @@
 | 梨のミニゲーム | [スポット1](https://ivyc259005kaku.github.io/ar-stamp-rally-demo/?debug&skip&spot=1) |
 | エンディングを見る | [エンディング](https://ivyc259005kaku.github.io/ar-stamp-rally-demo/?debug&skip&end) |
 | 最初から(オープニングつき) | [オープニングから](https://ivyc259005kaku.github.io/ar-stamp-rally-demo/?debug) |
+| カメラで本番を試す | [ARマーカー一覧](https://ivyc259005kaku.github.io/ar-stamp-rally-demo/markers.html)(画面のマーカーにスマホやiPadを向けます) |
 
 本番では、iPadのカメラで目印(マーカー)を読みとって遊びます。上のリンクは、マーカーがなくても画面のボタンで各ゲームを試せる「確認用」のページです。
 
@@ -22,7 +23,9 @@ iPadのカメラで、9か所に貼った「目印(マーカー)」を読みと�
 アプリのインストールは不要です。ブラウザ(Safari)で開くだけで動きます。
 
 ## 公開ページ
-https://ivyc259005kaku.github.io/ar-stamp-rally-demo/
+- 本番用(iPadのカメラを使います):https://ivyc259005kaku.github.io/ar-stamp-rally-demo/
+- ARマーカー一覧:https://ivyc259005kaku.github.io/ar-stamp-rally-demo/markers.html
+- パソコンで本番用のページを開くと、右下に「カメラなしで試す」と「マーカー一覧」のボタンが出ます。
 
 ## 遊び方の流れ
 1. オープニング(かぐらちゃんが、庄内神楽祭りの前に町を案内)

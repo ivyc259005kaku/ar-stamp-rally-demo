@@ -26,16 +26,19 @@ $('#btnGo').addEventListener('click',startCamera);
 var arStarted=false,gameOpen=false,blockUntil=0;
 function updateCam(){
  $('#cnt').textContent='スタンプ '+count()+' / 9'+(st.f?' ★':'');
+ document.querySelectorAll('#dbg button[data-i]').forEach(function(b){var k=+b.dataset.i;b.classList.toggle('done',k<9?!!st.s[k]:!!st.f)});
  var w=$('#finBtnWrap');w.innerHTML='';
  if(count()===9&&!st.f){var b=document.createElement('button');b.className='btn big';b.textContent='ぶたいへ行こう!';b.onclick=function(){openGame(9)};w.appendChild(b)}}
 function startCamera(){
  show('cam');updateCam();
  if(DEBUG){$('#look').style.display='none';var d=$('#dbg');d.innerHTML='';
-  for(var i=0;i<10;i++){(function(i){var b=document.createElement('button');b.className='btn small';b.textContent=i<9?(i+1)+' '+SPOTS[i].name:'さいご';b.onclick=function(){openGame(i)};d.appendChild(b)})(i)}
+  for(var i=0;i<10;i++){(function(i){var b=document.createElement('button');b.className='btn small';b.textContent=i<9?(i+1)+' '+SPOTS[i].name:'さいご';b.dataset.i=i;b.onclick=function(){openGame(i)};d.appendChild(b)})(i)}
   var eb=document.createElement('button');eb.className='btn small';eb.textContent='エンディング';eb.onclick=playEnding;d.appendChild(eb);
-  var h=document.createElement('div');h.id='dbgHelp';h.innerHTML='<div class="card"><img src="img/guide.svg" alt=""><div><b>お試しモード（カメラなし）</b><p>上のボタンを押すと、そのスポットのゲームを試せます。</p><p class="s">本番では、iPadのカメラで各スポットの目印（マーカー）を読みとると、ゲームが始まります。「さいご」は9つ集めたあとのゲームです。</p></div></div>';d.appendChild(h);
+  updateCam();
+  var h=document.createElement('div');h.id='dbgHelp';h.innerHTML='<div class="card"><img src="img/guide.svg" alt=""><div><b>お試しモード（カメラなし）</b><p>上のボタンを押すと、そのスポットのゲームを試せます。スタンプを取ったスポットは、緑色になります。</p><p class="s">本番では、iPadのカメラで各スポットの目印（マーカー）を読みとると、ゲームが始まります。「さいご」は9つ集めたあとのゲームです。カメラで試したいときは、<a href="markers.html">マーカー一覧</a>を開いてください。</p></div></div>';d.appendChild(h);
   if(/[?&]end/.test(location.search)){playEnding();return}
   var m=location.search.match(/spot=(\d+)/);if(m)openGame(parseInt(m[1],10)-1);return}
+ if(window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!$('#pcTry')){var pt=document.createElement('div');pt.id='pcTry';pt.innerHTML='<p>パソコンで見ている方へ</p><a class="btn small" href="./?debug&skip">カメラなしで試す</a><a class="btn small" href="markers.html">マーカー一覧</a>';$('#cam').appendChild(pt)}
  if(arStarted)return;arStarted=true;loadAR()}
 function loadScript(src){return new Promise(function(res,rej){var s=document.createElement('script');s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s)})}
 function loadAR(){
