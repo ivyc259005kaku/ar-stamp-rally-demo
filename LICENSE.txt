@@ -1,0 +1,25 @@
+Copyright (c) 2026 賀来 らら (Lara Kaku). All rights reserved.
+
+【提案用デモ / 無断使用禁止】
+このリポジトリ(公開しているプログラムとデータの一式)のコード、画像、イラスト、文章、データは、
+大分県内の小学校向けARスタンプラリーの提案(デモ)のために作成したものです。
+著作権者の書面または電子メールによる許可なく、
+複製・転載・再配布・改変・商用利用・他のイベントや制作物での使用を禁じます。
+閲覧と、提案内容の確認のための動作確認のみ許可します。
+
+This repository is a proposal demo. No license is granted to copy, modify,
+redistribute, or reuse any part of it (code, illustrations, text, data)
+without prior written permission from the copyright holder.
+Viewing and testing the demo for evaluation purposes only is permitted.
+
+■ 利用している外部ソフトウェア
+
+以下は本リポジトリには含まれず、実行時にCDNから読み込みます。著作権は各権利者にあり、上記の禁止事項は適用されません。
+
+* A-Frame 1.4.2 (MIT License) © A-Frame authors
+* MindAR 1.2.5 (MIT License) © hiukim
+   * TensorFlow.js (Apache License 2.0) © Google LLC を含みます
+
+■ 参考にした情報
+- 由布市「特産品」ページ、由布市「由布岳」ページ、YUFUINFOのページ
+  (事実の確認のみ。文章・画像の転載はしていません)
